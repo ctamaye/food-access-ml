@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (never commit raw data!)
+data/raw/
+data/interim/
+data/processed/
+
+# OS
+.DS_Store
+
+# Environments
+.venv/
+env/
+.conda/
+.idea/
+.vscode/
